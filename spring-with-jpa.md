@@ -1,3 +1,4 @@
+```xml
 <jpa:repositories base-package="com.nomura.sdt.domain.entity, com.nomura.sdt.domain.repository, com.nomura.sdt.domain.repository.search,  com.nomura.sdt.domain.repository.nav, com.nomura.sdt.domain.repository.health" repository-impl-postfix="Impl"
     entity-manager-factory-ref="entityManagerFactory" 
     transaction-manager-ref="transactionManager" />
@@ -24,3 +25,4 @@
       </props>
     </property>
   </bean>
+```
