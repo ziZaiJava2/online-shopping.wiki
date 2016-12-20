@@ -31,9 +31,14 @@
 ## Spring
 * Spring本身对于实现web-service的功能不提供任何帮助， 它的作用就像胶水一样把各种框架(springMVC JPA)以及我们的代码整合在一起。
 
-#代码分层
+# 代码分层
 * Model: model层一般是一些java bean 和Entity层类似。 不同的是entity层的类是数据表和java类的映射。 Model层里的类是对http请求的Request body 或者http 响应的Response body中的数据做映射。
 * Controller: 我们的web-service代码处理各种用户http 请求的入口。 各种Controller类中的各种方法来处理不同http请求。 一般Controller类中的方法只是简单的选择对应的service类，并且调用service类的方法来处理请求。
 * Service：一般service类会真正的做一些这个请求要做的代码逻辑， 比如做一些计算，调用其它服务的接口 调用DAO或者Repository层的方法来查询或者存储数据到数据库
 * Repository：Repository类中的方法封装了对数据库的一些操作。
 * Entity：数据库表到java对象的映射。
+
+# 构建Web-service
+## Eclipse中新建Web-service项目
+* Eclipse--> File--> New--> Dynamic Web Project; 
+* 工程名命名为 web-service 点击完成
