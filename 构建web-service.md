@@ -40,5 +40,29 @@
 
 # 构建Web-service
 ## Eclipse中新建Web-service项目
-* Eclipse--> File--> New--> Dynamic Web Project; 
-* 工程名命名为 web-service 点击完成
+* Eclipse--> File--> New--> Maven Project--> Next--> 选择 **maven-archetype-webapp**--> Next--> Group Id: java2, Artifact Id：web-service --> Finishe
+* 删掉 /src/main/webapp/下的index.jsp
+
+## 配置SpringMVC
+### 添加SpringMVC依赖到pom.xml
+``` xml
+<dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-webmvc</artifactId>
+    <version>4.3.2.RELEASE</version>
+</dependency>
+```
+### 配置将SpringMVC到web-service工程中
+* 打开 /src/main/webapp/WEB-INF/web.xml
+* 将下面的内容加入到 web.xml的<web-app> 标签里
+``` xml
+	<servlet>
+		<servlet-name>spring-mvc</servlet-name>
+		<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>spring-mvc</servlet-name>
+		<url-pattern>/</url-pattern>
+	</servlet-mapping>
+```
