@@ -13,7 +13,7 @@
                 |     |          |             |          |           |         |              |
                 |                                                               |              |
                 |                                                               |              |
-             spring mvc                                         hibernateJPA      mysql
+             spring mvc                                                    hibernateJPA      mysql
 ```
 上边的图是一个比较基础的web-service架构。
 
