@@ -164,3 +164,10 @@
 			<version>2.7.3</version>
 		</dependency>
 ```
+
+到此为止 以springMVC作为MVC框架的web-service 就已经建立起来了，可以在自己工程里建相应的Controller类 和Model类来简单的实现一个addUser Rest接口， 用postman 调一下试试
+
+______________________
+
+
+# 集成JPA到项目中
