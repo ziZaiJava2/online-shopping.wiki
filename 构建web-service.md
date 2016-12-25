@@ -128,7 +128,7 @@
 </web-app>
 ```
 
-* 配置JsonMessageConvert: 添加如下内容到springContext.xml 的<beans>标签中
+* 配置JsonMessageConvert: 添加如下内容到applicationContext.xml 的<beans>标签中
 ``` xml
 	<mvc:annotation-driven/>
 	<bean
@@ -145,7 +145,7 @@
 	</bean>
 ```
 
-配置好以后完整的springContext.xml 应该如下
+配置好以后完整的applicationContext.xml 应该如下
 ``` xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
