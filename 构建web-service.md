@@ -40,7 +40,33 @@
 
 # 构建Web-service
 ## Eclipse中新建Web-service项目
-* Eclipse--> File--> New--> Maven Project--> Next--> 选择 **maven-archetype-webapp**--> Next--> Group Id: java2, Artifact Id：web-service --> Finishe
+* Eclipse--> File--> New--> Maven Project--> Next--> 选择 **maven-archetype-webapp**--> Next--> Group Id: java2, Artifact Id：web-service --> Finished
+
+  这个时候，可以执行`mvn clean install`生成war包在target目录下。
+
+  将war包拷贝到tomcat，启动项目
+
+  同时也可以在maven中使用嵌入式的tomcat来运行程序
+
+  ```xml
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.tomcat.maven</groupId>
+				<artifactId>tomcat7-maven-plugin</artifactId>
+				<version>2.2</version>
+				<configuration>
+					<port>9090</port>
+					<path>/</path>
+				</configuration>
+			</plugin>
+		</plugins>
+		...
+	</build>
+  ```
+
+  `run configurations -> maven build -> new -> goal, workspace` 
+
 * 删掉 /src/main/webapp/下的index.jsp
 
 ## 配置SpringMVC
